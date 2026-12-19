@@ -1,0 +1,8 @@
+nama_produk,kategori,jumlah_item_toko,merek_di_toko,merek_pembanding,jumlah_merek_pembanding,status_pembanding
+Freon R11,Freon,2,Tanpa merek,National Refrigerants,1,tersedia
+Freon R134a,Freon,5,"Chemours, Jincool, Klea","Arkema Forane, Daikin, Genetron (Honeywell; kini Solstice), SRF (Floron)",4,tersedia
+Freon R22,Freon,3,"Chemours, Greencool","Arkema Forane, Daikin",2,tersedia
+Freon R32,Freon,5,"Chemours, Greencool","Arkema Forane, Daikin, Juhua, SRF (Floron)",4,tersedia
+Freon R404a,Freon,2,Tanpa merek,"Arkema Forane, Daikin",2,tersedia
+Kabel NYM,Kabel Power,3,Supreme,"Jembo, Sutrado Kabel, Voksel",3,tersedia
+Pipa AC tembaga,Pipa AC,2,"Saeki, Semko","Kembla (MM Kembla), Wieland",2,tersedia

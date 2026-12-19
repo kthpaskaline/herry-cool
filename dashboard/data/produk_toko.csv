@@ -1,0 +1,23 @@
+id_produk,nama_standar,nama_produk,merek,kategori,jenis_produk,varian,kemasan,satuan_harga,harga_jual,stok,status_stok,sumber_kemasan,sumber_satuan
+P010,Freon R11 Ecer,Freon R11,Tanpa merek,Freon,Freon R11,Tanpa varian,Ecer,per kg,60000,9.0,Normal,perkiraan,perkiraan
+P011,Freon R11 Can,Freon R11,Tanpa merek,Freon,Freon R11,Tanpa varian,Can,per can,347000,0.0,Habis,pemilik,umum
+P012,Freon R134a Ecer,Freon R134a,Tanpa merek,Freon,Freon R134a,Tanpa varian,Ecer,per kg,190000,9.6,Normal,perkiraan,perkiraan
+P013,Freon R134a Chemours Can,Freon R134a,Chemours,Freon,Freon R134a,Tanpa varian,Can,per can,2450000,0.0,Habis,perkiraan,umum
+P014,Freon R134a Jincool Kaleng,Freon R134a,Jincool,Freon,Freon R134a,Tanpa varian,Kaleng,per kaleng,86000,25.0,Normal,pemilik,umum
+P015,Freon R22 Chemours Can,Freon R22,Chemours,Freon,Freon R22,Tanpa varian,Can,per can,1950000,0.0,Habis,perkiraan,umum
+P016,Freon R22 Ecer,Freon R22,Tanpa merek,Freon,Freon R22,Tanpa varian,Ecer,per kg,180000,8.0,Normal,pemilik,perkiraan
+P017,Freon R22 Greencool Tabung,Freon R22,Greencool,Freon,Freon R22,Tanpa varian,Tabung,per tabung,150000,10.0,Normal,pemilik,umum
+P018,Freon R32 Chemours Can,Freon R32,Chemours,Freon,Freon R32,Tanpa varian,Can,per can,1800000,0.0,Habis,perkiraan,umum
+P019,Freon R32 Chemours Ecer,Freon R32,Chemours,Freon,Freon R32,Tanpa varian,Ecer,per kg,195000,0.0,Habis,pemilik,perkiraan
+P020,Freon R32 Ecer 1,Freon R32,Tanpa merek,Freon,Freon R32,Tanpa varian,Ecer,per kg,195000,5.0,Rendah,pemilik,perkiraan
+P021,Freon R32 Ecer 2,Freon R32,Tanpa merek,Freon,Freon R32,Tanpa varian,Ecer,per kg,195000,0.0,Habis,pemilik,perkiraan
+P022,Freon R32 Greencool Tabung,Freon R32,Greencool,Freon,Freon R32,Tanpa varian,Tabung,per tabung,190000,10.0,Normal,pemilik,umum
+P023,Freon R404a Can,Freon R404a,Tanpa merek,Freon,Freon R404a,Tanpa varian,Can,per can,1750000,2.0,Normal,pemilik,umum
+P024,Freon R404a Ecer,Freon R404a,Tanpa merek,Freon,Freon R404a,Tanpa varian,Ecer,per kg,180000,3.5,Normal,pemilik,perkiraan
+P031,Freon R134a Kaleng,Freon R134a,Tanpa merek,Freon Kaleng,Freon R134a,Tanpa varian,Kaleng,per kaleng,45000,6.0,Normal,pemilik,umum
+P033,Kabel NYM Supreme 2x1.5,Kabel NYM,Supreme,Kabel Power,Kabel NYM,2x1.5,Tidak berlaku,per meter,18000,11.0,Normal,-,perkiraan
+P034,Kabel NYM Supreme 2x2.5,Kabel NYM,Supreme,Kabel Power,Kabel NYM,2x2.5,Tidak berlaku,per meter,17000,4.0,Rendah,-,perkiraan
+P035,Kabel NYM Supreme 3x1.5,Kabel NYM,Supreme,Kabel Power,Kabel NYM,3x1.5,Tidak berlaku,per meter,24000,11.0,Normal,-,chat pemilik
+P036,Freon R134a Klea Kaleng,Freon R134a,Klea,Freon Kaleng,Freon R134a,Tanpa varian,Kaleng,per kaleng,65000,29.0,Normal,pemilik,umum
+P041,Pipa AC tembaga Saeki 1/4 + 3/8,Pipa AC tembaga,Saeki,Pipa AC,Pipa AC tembaga,1/4 + 3/8,Tidak berlaku,per meter,98000,21.0,Normal,-,chat pemilik
+P042,Pipa AC tembaga Semko 1/4 + 3/8,Pipa AC tembaga,Semko,Pipa AC,Pipa AC tembaga,1/4 + 3/8,Tidak berlaku,per meter,68000,0.0,Habis,-,perkiraan

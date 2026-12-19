@@ -1,0 +1,100 @@
+kolom,keterangan
+ada_stok,Ya jika minimal satu item bersangkutan stoknya > 0
+akurasi,Akurasi
+alasan,Alasan perubahan
+asal,Asal data
+atribut,Nama atribut fakta
+bagian,Bagian notebook atau keterangan baris
+benar,True bila tebakan benar
+cakupan,"produk, merek, atau jenis: seberapa luas nilai berlaku"
+cara_pembuatan,Teknik pembuatan teks sintetis
+catatan,Catatan sumber atau alasan
+dari,Nilai lama
+data,Nama data
+detail,Rincian hasil
+diterapkan_di,"notebook, atau riset_spesifikasi.csv dan paket sebelumnya"
+evaluasi,Nama evaluasi
+f1_macro,F1 makro
+file,Nama berkas
+harga_jual,"Harga jual toko (Rupiah), data pemilik tanpa perubahan"
+harga_jual_rp,"Harga jual toko (Rupiah), data pemilik tanpa perubahan"
+harga_pengganti,Harga pengganti
+harga_per_satuan_rp,harga_jual dibagi isi_bersih (per kg atau per meter)
+id_habis,Item stok habis
+id_pengganti,Item pengganti sejenis
+id_produk,Kode item toko (P010 sampai P042 untuk 22 item dalam cakupan)
+id_produk_asal,"Item POS asal teks, untuk pembagian tanpa kebocoran"
+id_produk_toko,Daftar id_produk anggota
+id_umum,Kode produk umum
+isi_bersih,Isi bersih dari pemilik atau data POS
+jenis,Jenis data
+jenis_nilai,"batas_spesifikasi, klaim_halaman, komposisi_sds, komposisi_campuran, atau kode_material. Kemurnian tidak boleh dibaca sebagai peringkat mutu"
+jenis_produk,Salah satu dari 7 jenis dalam cakupan
+jumlah,Jumlah temuan
+jumlah_atribut,Jumlah fakta merek pembanding untuk jenis itu
+jumlah_baris_terdampak,Jumlah baris terdampak
+jumlah_fakta,Jumlah baris fakta item di fakta_produk_final
+jumlah_item_toko,Jumlah item toko yang tergabung
+jumlah_kosong,Jumlah sel kosong sebelum penanganan
+jumlah_merek_pembanding,Jumlah merek pembanding untuk jenis itu
+jumlah_teks,Jumlah teks
+kategori,Kategori di POS (penulisan baku)
+ke,Nilai baru
+kemasan,"Ecer, Can, Kaleng, atau Tabung; 'Tidak berlaku' untuk pipa dan kabel"
+kemasan_di_toko,Kemasan yang dijual toko
+kemasan_pengganti,Kemasan pengganti
+kemurnian_atau_bahan,"Kemurnian, komposisi, atau kode bahan. '(acuan jenis)' berarti tingkat jenis dan bukan hasil uji produk toko"
+keterangan,Keterangan
+kode,Kode material
+kolom,Nama kolom
+kolom_atau_berkas,Kolom atau berkas yang diubah
+label_benar,Label sebenarnya
+label_cakupan,Label kelas model: 7 jenis dalam cakupan atau 'Di luar cakupan'
+label_jenis_produk,Jenis produk rinci dari POS
+label_tebakan,Label tebakan model
+lulus,True bila lulus
+masalah,Masalah yang ditemukan
+merek,Merek item; merek listing toko untuk item tanpa merek pabrik; 'Tidak diketahui' bila asal tabung tidak diketahui
+merek_di_toko,Merek yang dijual toko untuk produk ini
+merek_pembanding,Merek atau distributor pembanding
+merek_toko,Merek item toko
+nama_asli,Nama di POS sebelum dirapikan
+nama_produk,"Nama standar item (produk_final) atau nama produk umum (produk_toko, produk_umum, pembanding_per_item)"
+nama_standar,Nama item yang diseragamkan dan unik
+negara_produsen,Negara pembuatan bersumber; kosong bila tidak ditemukan
+nilai,Nilai atribut sesuai sumber
+padanan_EN,Padanan EN
+padanan_UNS,Padanan UNS
+pemeriksaan,Nama pemeriksaan
+peringkat,Urutan teknis (fakta tingkat A terbanyak lalu abjad); bukan peringkat mutu
+produk_habis,Nama item stok habis
+produk_pengganti,Nama item pengganti
+produsen,Produsen atau pemilik merek bersumber; kosong bila tidak ditemukan
+ringkasan_fakta,Ringkasan fakta kunci untuk tampilan
+satuan,Satuan nilai; kosong bila tidak ada
+satuan_harga,"Satuan harga_jual (per kg, per can, per kaleng, per tabung, per meter)"
+satuan_isi,kg atau m
+sistem,Sistem penamaan material
+split,latih atau uji
+standar_acuan,Standar acuan. '(acuan jenis)' berarti standar tingkat jenis dan bukan klaim produk toko lulus uji
+status,Status riset atau keterbatasan
+status_pembanding,tersedia atau pembanding belum tersedia
+status_perbandingan,Alasan item tidak masuk dataset perbandingan
+status_stok,"Normal, Rendah, atau Habis (dari POS)"
+stok,Stok per 2026-10-25; satuan mengikuti satuan_harga dan tidak boleh dijumlahkan lintas kemasan
+sumber,Nama dokumen atau halaman sumber
+sumber_kemasan,pemilik = tertulis di data; perkiraan = disimpulkan tim; - = tidak ada
+sumber_satuan,"chat pemilik, umum, perkiraan, atau -"
+sumber_utama,Sumber yang paling banyak dipakai item ini
+tahap,Tahap cleaning
+tanggal_akses,Tanggal akses sumber terbaru
+tanggal_data,Tanggal data
+teks,Teks nama produk (asli atau sintetis)
+terisi_%,Persentase terisi
+tindakan,Tindakan yang dilakukan
+tingkat_A,Jumlah fakta tingkat A
+tingkat_B,Jumlah fakta tingkat B
+tingkat_sumber,A = dokumen resmi produsen atau instansi; B = salinan atau distributor yang jelas; C = listing marketplace (tidak dipakai sebagai fakta); P = pemilik atau data POS
+ukuran_perkiraan,ya bila isi bersih berasal dari perkiraan; tidak untuk 22 item
+url,Tautan sumber
+varian,Standar untuk freon; ukuran kabel; set pipa

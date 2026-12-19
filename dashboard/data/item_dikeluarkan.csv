@@ -1,0 +1,23 @@
+id_produk,nama_standar,kategori,jenis_produk,status_perbandingan
+P001,Asse Flash Hijau,Chemical AC,Chemical AC pembersih,Bukan kategori prioritas perbandingan
+P002,Asse Coil Merah,Chemical AC,Chemical AC pembersih,Bukan kategori prioritas perbandingan
+P003,Blue Gaz,Gas,Gas,Jenis gas belum diketahui
+P004,Daktip berlem Saeki,Daktip,Daktip berlem,Bukan kategori prioritas perbandingan
+P005,Daktip berlem Saeki 15 m,Daktip,Daktip berlem,Bukan kategori prioritas perbandingan
+P006,Daktip tanpa lem Saeki,Daktip,Daktip tanpa lem,Bukan kategori prioritas perbandingan
+P007,Dinabolt M10,Dinabolt,Dinabolt,Bukan kategori prioritas perbandingan
+P008,Selang drain AC Tins,Drain Pipa AC,Selang drain AC,Bukan kategori prioritas perbandingan
+P009,Filter drier EK 306,Freon,Filter drier,Bukan kategori prioritas perbandingan
+P025,Freon R407 Can,Freon,Freon R407,Varian tidak tercatat
+P026,Freon R407 Ecer,Freon,Freon R407,Varian tidak tercatat
+P027,Freon R410 Ecer,Freon,Freon R410,Varian tidak tercatat
+P028,Freon R410 eFreeze Can,Freon,Freon R410,Varian tidak tercatat
+P029,Freon R410 Greencool Tabung,Freon,Freon R410,Varian tidak tercatat
+P030,Gas Kaleng,Gas,Gas,Jenis gas belum diketahui
+P032,Kabel power Eterna 3x2.5,Kabel Power,Kabel power,Jenis kabel belum dikonfirmasi
+P037,Oli kompresor ND-OIL8,Oli Kompresor,Oli kompresor,Bukan kategori prioritas perbandingan
+P038,Pentil kulkas 1/4,Pentil Kulkas,Pentil kulkas,Bukan kategori prioritas perbandingan
+P039,Pentil kulkas 3/16,Pentil Kulkas,Pentil kulkas,Bukan kategori prioritas perbandingan
+P040,Perak las,Perak Las,Perak las,Bukan kategori prioritas perbandingan
+P043,Tabung freon kosong Besar,Tabung Freon,Tabung freon kosong,Bukan kategori prioritas perbandingan
+P044,Tabung freon kosong Kecil,Tabung Freon,Tabung freon kosong,Bukan kategori prioritas perbandingan

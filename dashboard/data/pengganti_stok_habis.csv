@@ -1,0 +1,15 @@
+id_habis,produk_habis,id_pengganti,produk_pengganti,kemasan_pengganti,harga_pengganti
+P011,Freon R11 Can,P010,Freon R11 Ecer,Ecer,60000
+P013,Freon R134a Chemours Can,P012,Freon R134a Ecer,Ecer,190000
+P013,Freon R134a Chemours Can,P014,Freon R134a Jincool Kaleng,Kaleng,86000
+P013,Freon R134a Chemours Can,P031,Freon R134a Kaleng,Kaleng,45000
+P013,Freon R134a Chemours Can,P036,Freon R134a Klea Kaleng,Kaleng,65000
+P015,Freon R22 Chemours Can,P016,Freon R22 Ecer,Ecer,180000
+P015,Freon R22 Chemours Can,P017,Freon R22 Greencool Tabung,Tabung,150000
+P018,Freon R32 Chemours Can,P020,Freon R32 Ecer 1,Ecer,195000
+P018,Freon R32 Chemours Can,P022,Freon R32 Greencool Tabung,Tabung,190000
+P019,Freon R32 Chemours Ecer,P020,Freon R32 Ecer 1,Ecer,195000
+P019,Freon R32 Chemours Ecer,P022,Freon R32 Greencool Tabung,Tabung,190000
+P021,Freon R32 Ecer 2,P020,Freon R32 Ecer 1,Ecer,195000
+P021,Freon R32 Ecer 2,P022,Freon R32 Greencool Tabung,Tabung,190000
+P042,Pipa AC tembaga Semko 1/4 + 3/8,P041,Pipa AC tembaga Saeki 1/4 + 3/8,Tidak berlaku,98000
